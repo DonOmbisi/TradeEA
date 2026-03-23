@@ -476,7 +476,7 @@ void IdentifyOrderBlock()
                     DrawRectangle("OrderBlock", currentOrderBlock.time, currentOrderBlock.high, 
                                  TimeCurrent(), currentOrderBlock.low, clrMediumPurple);
                     DrawRectangle("EntryZone", currentOrderBlock.time, currentOrderBlock.entryHigh, 
-                                 TimeCurrent(), currentOrderBlock.entryLow, clrPurple);
+                                 TimeCurrent(), currentOrderBlock.entryLow, clrTeal);
                 }
                 
                 Print("BULLISH ORDER BLOCK identified: ", currentOrderBlock.low, " - ", currentOrderBlock.high);
@@ -510,7 +510,7 @@ void IdentifyOrderBlock()
                     DrawRectangle("OrderBlock", currentOrderBlock.time, currentOrderBlock.high, 
                                  TimeCurrent(), currentOrderBlock.low, clrMediumPurple);
                     DrawRectangle("EntryZone", currentOrderBlock.time, currentOrderBlock.entryHigh, 
-                                 TimeCurrent(), currentOrderBlock.entryLow, clrPurple);
+                                 TimeCurrent(), currentOrderBlock.entryLow, clrTeal);
                 }
                 
                 Print("BEARISH ORDER BLOCK identified: ", currentOrderBlock.low, " - ", currentOrderBlock.high);
